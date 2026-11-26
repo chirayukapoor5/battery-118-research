@@ -1,0 +1,12 @@
+{
+  "historical_rows": 119592,
+  "validation_rows": 108661,
+  "historical_dates": 11,
+  "historical_predictions_identical": false,
+  "paired_day_bootstrap_f1_deltas": [
+    -0.03513036560055436,
+    0.007327381650203385,
+    0.05197452053752423
+  ],
+  "legacy_files_verified": 48
+}

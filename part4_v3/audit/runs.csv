@@ -1,0 +1,5 @@
+split,outcome,n,runs,max_len,median_len,top10_share
+validation,FP,15944,1844,205,2,0.07952834922
+validation,FN,4638,654,64,2,0.1099611902
+test,FP,25341,3038,202,3,0.06380963656
+test,FN,8988,1651,62,2,0.04617267468

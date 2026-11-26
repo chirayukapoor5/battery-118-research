@@ -1,0 +1,7 @@
+time,step
+Until 10:01,"Rack temperature, SOC
+and trailing current"
+At 10:01,"Model estimates chance
+of a rise by 10:31"
+At 10:31,"Compare with the measured
+same-rack temperature"

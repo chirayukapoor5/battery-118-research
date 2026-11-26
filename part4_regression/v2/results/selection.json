@@ -1,0 +1,69 @@
+{
+  "python": "3.11.14",
+  "numpy": "2.0.2",
+  "pandas": "2.2.3",
+  "sklearn": "1.9.1",
+  "threshold": 0.038194444444442865,
+  "pilot_days": [
+    "2025-02-27",
+    "2025-03-17",
+    "2025-04-02"
+  ],
+  "pilot_positives": 10696,
+  "features_B": [
+    "T_mean",
+    "T_min",
+    "T_max",
+    "T_std",
+    "T_spread",
+    "T_mean_lag1",
+    "T_mean_lag5",
+    "T_mean_past5_mean",
+    "T_mean_past5_std",
+    "T_mean_rate",
+    "soc"
+  ],
+  "features_C": [
+    "T_mean",
+    "T_min",
+    "T_max",
+    "T_std",
+    "T_spread",
+    "T_mean_lag1",
+    "T_mean_lag5",
+    "T_mean_past5_mean",
+    "T_mean_past5_std",
+    "T_mean_rate",
+    "soc",
+    "current_A",
+    "current_rms_5min"
+  ],
+  "sha256": {
+    "person4.7z": "154ba12190a2daa63a008ac7452696d0e993c46c838aff71da360ae8b6b68361",
+    "person5.7z": "9a29cb8ea6c7793a035bcdb95a23ea38b69435a7ce8329ece3ddd5843d9c2b25"
+  },
+  "splits": {
+    "train": {
+      "rows": 320896,
+      "positives": 80212,
+      "first_origin": "2025-02-27 08:44:00",
+      "last_origin": "2025-04-02 23:30:00"
+    },
+    "validation": {
+      "rows": 108661,
+      "positives": 20245,
+      "first_origin": "2025-04-03 00:11:00",
+      "last_origin": "2025-04-13 23:30:00"
+    },
+    "test": {
+      "rows": 119592,
+      "positives": 24604,
+      "first_origin": "2025-04-14 00:11:00",
+      "last_origin": "2025-04-24 23:30:00"
+    }
+  },
+  "pilot_D_components": 6,
+  "pilot_D_retained": 0.9787683840584592,
+  "winner": "ET-full",
+  "selection": "Highest validation positive F1, then precision, then listed order"
+}

@@ -1,0 +1,32 @@
+source,field,level,meaning,unit_or_scale,role
+Person 5,battery_id,battery,Battery system identifier,ID,key
+Person 5,rack_id,rack,Rack identifier 0 through 7,ID,key
+Person 5,available_at,rack-minute,Time at end of aggregation minute,archive clock,key and split
+Person 5,T_mean,rack-minute,Mean of temperature probes,source temperature units,predictor
+Person 5,T_min,rack-minute,Minimum of temperature probes,source temperature units,predictor
+Person 5,T_max,rack-minute,Maximum of temperature probes,source temperature units,predictor
+Person 5,T_std,rack-minute,Standard deviation across temperature probes,source temperature units,predictor
+Person 5,T_spread,rack-minute,Range across temperature probes,source temperature units,predictor
+Person 5,current_A,rack-minute,Signed mean rack current,A in field name with scaling unverified,predictor
+Person 5,voltage_V,rack-minute,Rack voltage,V in field name with scaling unverified,archived PCA input
+Person 5,T_mean_lag1,rack-minute,Mean temperature one minute earlier,source temperature units,predictor
+Person 5,T_mean_lag5,rack-minute,Mean temperature five minutes earlier,source temperature units,predictor
+Person 5,T_mean_past5_mean,rack-minute,Mean temperature over recent five-minute window,source temperature units,predictor
+Person 5,T_mean_past5_std,rack-minute,Recent five-minute temperature variability,source temperature units,predictor
+Person 5,T_mean_rate,rack-minute,Archived recent temperature rate,source temperature rate,predictor
+Person 5,abs_current_past5,rack-minute,Recent absolute-current summary,source current units,archived PCA input
+Person 5,current_rms_5min,rack-minute,Five-minute root mean square from squared raw current summaries,source current units,predictor
+Person 5,soc,rack-minute,State of charge,fraction,predictor
+Person 5,PC1–PC6,rack-minute,Archived weighted combinations of standardized original features,component scores,archived representation
+Person 5,delta_T_30min,rack-minute,Mean temperature at issue plus 30 minutes minus value at issue,source temperature units,continuous outcome
+Person 5,high_rise,rack-minute,Future change strictly exceeds frozen threshold,0 or 1,binary outcome
+Person 5,scenario,rack-minute,Retrospective regime grouping may use future minutes,category,analysis only
+Person 5,source_day,rack-minute,Recorded source date for observation,archive date,key for displayed trajectories
+Person 5,split,rack-minute,Train validation or historical test,category,partition
+Person 5,sample_count,rack-minute,Number of readings contributing to origin minute,count,quality audit
+Person 4,battery_id and available_at,system-minute,System ID and minute-end timestamp,ID and archive clock,join key
+Person 4,mean_abs_current,system-minute,Mean magnitude of system current,source current units,history and illustration
+Person 4,mean_current,system-minute,Signed mean system current,source current units,history
+Person 4,load_state,system-minute,Non-low if qualifying system current reaches 20 in magnitude,category,history and diagnosis
+Person 4,valid_count,system-minute,Number of valid current samples,count,quality check and denominator
+Person 4,positive_count and negative_count,system-minute,Samples reaching positive and negative activity thresholds,count,history

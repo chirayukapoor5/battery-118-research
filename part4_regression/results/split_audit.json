@@ -1,0 +1,97 @@
+{
+  "horizon_minutes": 5,
+  "predictors": {
+    "standardized": [
+      "T_mean",
+      "T_min",
+      "T_max",
+      "T_std",
+      "T_spread",
+      "current_A",
+      "voltage_V",
+      "T_mean_lag1",
+      "T_mean_lag5",
+      "T_mean_past5_mean",
+      "T_mean_past5_std",
+      "T_mean_rate",
+      "abs_current_past5",
+      "current_sq_past5"
+    ],
+    "pca": [
+      "PC1",
+      "PC2",
+      "PC3",
+      "PC4",
+      "PC5",
+      "PC6"
+    ]
+  },
+  "cutoffs": [
+    "2025-01-23 02:26:24",
+    "2025-01-23 13:13:12"
+  ],
+  "pca_training_variance_pct": 97.2332303372242,
+  "splits": {
+    "train": {
+      "input_rows": 15400,
+      "boundary_exclusions": 40,
+      "unavailable_labels": 48,
+      "usable_rows": 15312,
+      "first_origin": "2025-01-21 18:06:00",
+      "last_origin": "2025-01-23 02:21:00",
+      "last_target": "2025-01-23 02:26:00",
+      "valid_labels_without_exported_feature_row": 32,
+      "rows_by_rack": {
+        "0": 1914,
+        "1": 1914,
+        "2": 1914,
+        "3": 1914,
+        "4": 1914,
+        "5": 1914,
+        "6": 1914,
+        "7": 1914
+      }
+    },
+    "validation": {
+      "input_rows": 5136,
+      "boundary_exclusions": 40,
+      "unavailable_labels": 0,
+      "usable_rows": 5096,
+      "first_origin": "2025-01-23 02:32:00",
+      "last_origin": "2025-01-23 13:08:00",
+      "last_target": "2025-01-23 13:13:00",
+      "valid_labels_without_exported_feature_row": 0,
+      "rows_by_rack": {
+        "0": 637,
+        "1": 637,
+        "2": 637,
+        "3": 637,
+        "4": 637,
+        "5": 637,
+        "6": 637,
+        "7": 637
+      }
+    },
+    "test": {
+      "input_rows": 5136,
+      "boundary_exclusions": 0,
+      "unavailable_labels": 40,
+      "usable_rows": 5096,
+      "first_origin": "2025-01-23 13:19:00",
+      "last_origin": "2025-01-23 23:55:00",
+      "last_target": "2025-01-24 00:00:00",
+      "valid_labels_without_exported_feature_row": 0,
+      "rows_by_rack": {
+        "0": 637,
+        "1": 637,
+        "2": 637,
+        "3": 637,
+        "4": 637,
+        "5": 637,
+        "6": 637,
+        "7": 637
+      }
+    }
+  },
+  "diagnostic_model_selected_on_validation": "ols_standardized"
+}

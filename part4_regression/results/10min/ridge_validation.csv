@@ -1,0 +1,11 @@
+representation,alpha,validation_rmse_c,selected
+standardized,0.01,0.322064862388,True
+standardized,0.1,0.322095555782,False
+standardized,1,0.322345888576,False
+standardized,10,0.323490751668,False
+standardized,100,0.326843052343,False
+pca,0.01,0.311948133612,True
+pca,0.1,0.311948798104,False
+pca,1,0.311955444164,False
+pca,10,0.312022018478,False
+pca,100,0.312698972371,False

@@ -1,0 +1,4 @@
+split,rows,verifiable_endpoints,absent_endpoints,max_error,partial_rack_origins,origin_start,origin_end,last_label,dates,min_readings,max_readings,tied_threshold
+train,320896,307304,13592,0.0,0,2025-02-27 08:44:00,2025-04-02 23:30:00,2025-04-03,30,5.0,12.0,30
+validation,108661,104261,4400,0.0,1,2025-04-03 00:11:00,2025-04-13 23:30:00,2025-04-14,10,5.0,12.0,8
+test,119592,114752,4840,0.0,0,2025-04-14 00:11:00,2025-04-24 23:30:00,2025-04-25,11,5.0,12.0,9
